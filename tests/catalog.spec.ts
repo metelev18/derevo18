@@ -17,7 +17,7 @@ test('renders all house projects with local images and working links', async ({ 
   await expect(page.locator('.catalog-card')).toHaveCount(houseProjects.length);
   await expect(page.getByRole('link', { name: 'Дома', exact: true })).toHaveAttribute('aria-current', 'page');
   await expect(page.locator('.catalog-card').first().getByRole('link', { name: 'Проект дома «Подшивалово»' }).first()).toHaveAttribute('href', '/catalog-house/dom-podshivalovo/');
-  const sources = await page.locator('.catalog-card img').evaluateAll((images) => images.map((image) => image.getAttribute('src')));
+  const sources = await page.locator('.catalog-card .fitted-image__foreground').evaluateAll((images) => images.map((image) => image.getAttribute('src')));
   expect(sources).toHaveLength(houseProjects.length);
   expect(sources.every((source) => source?.startsWith('/media/') && !source.includes('tildacdn.com'))).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
@@ -56,9 +56,9 @@ test('switches catalog images and opens the expanded gallery', async ({ page }) 
 
   const showcase = page.locator('.project-showcase');
   await expect(showcase.locator('.project-gallery__thumbs button')).toHaveCount(project.gallery.length + (project.floorPlans?.length ?? 0));
-  await expect(showcase.locator('.project-gallery__stage img')).toHaveAttribute('src', project.gallery[0]!);
+  await expect(showcase.locator('.project-gallery__stage .fitted-image__foreground')).toHaveAttribute('src', project.gallery[0]!);
   await page.getByRole('button', { name: 'Следующее изображение' }).first().click();
-  await expect(showcase.locator('.project-gallery__stage img')).toHaveAttribute('src', project.gallery[1]!);
+  await expect(showcase.locator('.project-gallery__stage .fitted-image__foreground')).toHaveAttribute('src', project.gallery[1]!);
 
   await showcase.getByRole('button', { name: 'Открыть фотографию на весь экран' }).click();
   const dialog = page.getByRole('dialog', { name: `Галерея проекта ${project.title}` });

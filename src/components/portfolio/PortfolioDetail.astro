@@ -9,6 +9,7 @@ interface Props {
 }
 
 const { project } = Astro.props;
+const images = [...new Set([...project.images, ...(project.floorPlans ?? [])])];
 const details = [
   project.buildingType ? { label: 'Тип объекта', value: project.buildingType } : null,
   project.area ? { label: 'Площадь', value: project.area } : null,
@@ -23,7 +24,8 @@ const details = [
   <main>
     <PortfolioGallery
       title={project.title}
-      images={project.images}
+      images={images}
+      floorPlans={project.floorPlans}
       description={project.description}
       details={details}
       features={project.features}

@@ -28,6 +28,8 @@ test('uses local images and switches the accessible gallery', async ({ page }) =
   await expect(gallery.getByRole('img')).toHaveAttribute('src', '/media/history-house-1.webp');
   await gallery.getByRole('button', { name: 'Следующая фотография' }).click();
   await expect(gallery.getByRole('img')).toHaveAttribute('src', '/media/history-house-2.webp');
+  await expect(gallery.getByRole('img')).toHaveCSS('object-fit', 'contain');
+  await expect(gallery.locator('.fitted-image__backdrop')).toHaveAttribute('src', '/media/history-house-2.webp');
   const source = await gallery.getByRole('img').getAttribute('src');
   expect(source).not.toContain('tildacdn.com');
 });

@@ -807,6 +807,13 @@ content:
               multiple: true
               unique: true
             description: Сначала фотографии объекта и этапов строительства, затем визуализации проекта и планировки. Перетаскивайте изображения для изменения порядка.
+          - name: floorPlans
+            label: Планировки и схемы
+            type: image
+            options:
+              multiple: true
+              unique: true
+            description: Показываются целиком на нейтральном фоне без размытия. Новые схемы добавляются в конец галереи; уже загруженные можно выбрать из библиотеки.
 
       - name: portfolio_settings
         label: SEO портфолио

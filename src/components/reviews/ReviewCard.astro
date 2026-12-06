@@ -1,5 +1,6 @@
 ---
 import type { CustomerReview } from '../../data/reviews';
+import FittedImage from '../ui/FittedImage';
 
 interface Props {
   review: CustomerReview;
@@ -10,7 +11,7 @@ const { review } = Astro.props;
 
 <article class="review-card">
   <a href={review.route} aria-label={review.title}>
-    <figure><img src={review.cover} alt="" loading="lazy" width="720" height="554" /></figure>
+    <figure><FittedImage src={review.cover} alt="" width={720} height={554} /></figure>
     <div class="review-card__body">
       <h2>{review.title}</h2>
       {review.description && <p>{review.description}</p>}

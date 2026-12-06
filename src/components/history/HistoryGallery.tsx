@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { HistoryImage } from '../../data/history';
 import ArrowIcon from '../ui/ArrowIcon';
+import FittedImage from '../ui/FittedImage';
 
 export default function HistoryGallery({ images }: { images: HistoryImage[] }) {
   const [active, setActive] = useState(0);
@@ -12,7 +13,7 @@ export default function HistoryGallery({ images }: { images: HistoryImage[] }) {
   return (
     <section className="history-gallery container" aria-label="Фотографии объектов компании">
       <div className="history-gallery__viewport">
-        <img src={image.src} alt={image.alt} width="1800" height="1100" loading="lazy" />
+        <FittedImage src={image.src} alt={image.alt} width={1800} height={1100} />
         <button className="history-gallery__arrow history-gallery__arrow--left" type="button" onClick={() => move(-1)} aria-label="Предыдущая фотография">
           <ArrowIcon direction="left" />
         </button>

@@ -1,15 +1,15 @@
 import { useCallback, useState } from 'react';
 import ArrowIcon from '../ui/ArrowIcon';
 import GalleryLightbox from '../ui/GalleryLightbox';
+import FittedImage from '../ui/FittedImage';
 
 interface Props {
   title: string;
   images: string[];
   floorPlans?: string[];
-  fit?: 'cover' | 'contain';
 }
 
-export default function ProjectGallery({ title, images, floorPlans = [], fit = 'cover' }: Props) {
+export default function ProjectGallery({ title, images, floorPlans = [] }: Props) {
   const [active, setActive] = useState(0);
   const [expanded, setExpanded] = useState(false);
   const canMove = images.length > 1;
@@ -28,8 +28,8 @@ export default function ProjectGallery({ title, images, floorPlans = [], fit = '
     <div className="project-gallery">
       <div className="project-gallery__stage">
         <button className="project-gallery__expand" type="button" onClick={() => setExpanded(true)} aria-label="Открыть фотографию на весь экран">
-          <img src={activeImage} alt={imageAlt} width="1400" height="1000" style={{ objectFit: floorPlans.includes(activeImage) ? 'contain' : fit }} />
-          <span aria-hidden="true">↗</span>
+          <FittedImage src={activeImage} alt={imageAlt} width={1400} height={1000} neutral={floorPlans.includes(activeImage)} loading="eager" />
+          <span className="gallery-expand-icon" aria-hidden="true">↗</span>
         </button>
         {canMove && (
           <>
@@ -55,7 +55,7 @@ export default function ProjectGallery({ title, images, floorPlans = [], fit = '
               aria-pressed={index === active}
               key={image}
             >
-              <img src={image} alt="" width="180" height="120" loading={index < 5 ? 'eager' : 'lazy'} />
+              <FittedImage src={image} alt="" width={180} height={120} neutral={floorPlans.includes(image)} loading={index < 5 ? 'eager' : 'lazy'} />
             </button>
           ))}
         </div>

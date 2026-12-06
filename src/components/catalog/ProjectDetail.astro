@@ -4,6 +4,7 @@ import ContactMapSection from '../site/ContactMapSection.astro';
 import Breadcrumbs from '../ui/Breadcrumbs.astro';
 import CatalogCard from './CatalogCard.astro';
 import ProjectGallery from './ProjectGallery';
+import FittedImage from '../ui/FittedImage';
 import { basePackageSections, getProjectDescription, getProjectSeo, getRelatedProjects, interiorSections, type CatalogProject } from '../../data/catalog';
 import { siteContent } from '../../data/site';
 import SiteLayout from '../../layouts/SiteLayout.astro';
@@ -56,7 +57,7 @@ const specs = [
           <h2 id="project-floor-plans-title">Планировка</h2>
           <p>Нажмите на схему, чтобы рассмотреть её на весь экран. Планировку можно изменить под ваши пожелания.</p>
         </div>
-        <ProjectGallery title={`${project.title} — планировка`} images={floorPlans} fit="contain" client:visible />
+        <ProjectGallery title={`${project.title} — планировка`} images={floorPlans} floorPlans={floorPlans} client:visible />
       </section>
     )}
 
@@ -101,7 +102,7 @@ const specs = [
           <div class="project-interior__grid">
             {interiorSections.map((section) => (
               <article>
-                <img src={section.image} alt={`${section.title} в деревянном доме`} width="900" height="620" loading="lazy" />
+                <FittedImage className="project-interior__image" src={section.image} alt={`${section.title} в деревянном доме`} width={900} height={620} />
                 <div>
                   <h3>{section.title}</h3>
                   <p>{section.description}</p>

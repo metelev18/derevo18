@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { homeContent } from '../../data/home';
 import ArrowIcon from '../ui/ArrowIcon';
 import SectionTitle from '../ui/SectionTitle';
+import FittedImage from '../ui/FittedImage';
 
 export default function Portfolio() {
   const [active, setActive] = useState<number | null>(null);
@@ -25,8 +26,8 @@ export default function Portfolio() {
       <div className="portfolio-grid container">
         {homeContent.portfolio.map((portfolioItem, index) => (
           <button className="portfolio-card" type="button" key={portfolioItem.title} onClick={() => setActive(index)}>
-            <img src={portfolioItem.image} alt="" loading="lazy" />
-            <span>{portfolioItem.title}</span>
+            <FittedImage src={portfolioItem.image} alt="" />
+            <span className="portfolio-card__title">{portfolioItem.title}</span>
           </button>
         ))}
       </div>

@@ -26,7 +26,7 @@ describe('portfolio content', () => {
 
   it('uses unique source-compatible routes and local images', () => {
     const routes = portfolioProjects.map((project) => project.route);
-    const images = portfolioProjects.flatMap((project) => [project.cover, ...project.images]);
+    const images = portfolioProjects.flatMap((project) => [project.cover, ...project.images, ...(project.floorPlans ?? [])]);
     expect(new Set(routes).size).toBe(routes.length);
     expect(routes.every((route) => route.startsWith('/portfolio/tproduct/') && route.endsWith('/'))).toBe(true);
     expect(images.every(isSafeLocalMediaPath)).toBe(true);

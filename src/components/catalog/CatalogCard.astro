@@ -1,5 +1,6 @@
 ---
 import type { CatalogProject } from '../../data/catalog';
+import FittedImage from '../ui/FittedImage';
 
 interface Props {
   project: CatalogProject;
@@ -10,7 +11,7 @@ const { project } = Astro.props;
 
 <article class="catalog-card">
   <a class="catalog-card__image" href={project.route} aria-label={project.title}>
-    <img src={project.image} alt={project.title} width="640" height="520" loading="lazy" />
+    <FittedImage src={project.image} alt={project.title} width={640} height={520} neutral={project.floorPlans?.includes(project.image)} />
   </a>
   <div class="catalog-card__body">
     <h3><a href={project.route}>{project.title}</a></h3>

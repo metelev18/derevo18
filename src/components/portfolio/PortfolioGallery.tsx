@@ -1,16 +1,18 @@
 import { useCallback, useEffect, useState } from 'react';
 import ArrowIcon from '../ui/ArrowIcon';
 import GalleryLightbox from '../ui/GalleryLightbox';
+import FittedImage from '../ui/FittedImage';
 
 interface Props {
   title: string;
   images: string[];
+  floorPlans?: string[];
   description?: string;
   details?: Array<{ label: string; value: string }>;
   features?: string[];
 }
 
-export default function PortfolioGallery({ title, images, description, details = [], features = [] }: Props) {
+export default function PortfolioGallery({ title, images, floorPlans = [], description, details = [], features = [] }: Props) {
   const [active, setActive] = useState(0);
   const [expanded, setExpanded] = useState(false);
   const canMove = images.length > 1;
@@ -34,8 +36,8 @@ export default function PortfolioGallery({ title, images, description, details =
       <div className="portfolio-viewer__inner">
         <div className="portfolio-viewer__stage">
           <button className="portfolio-viewer__expand" type="button" onClick={() => setExpanded(true)} aria-label="Открыть фотографию на весь экран">
-            <img src={images[active]} alt={`${title}, фотография ${active + 1}`} width="1800" height="1200" />
-            <span aria-hidden="true">↗</span>
+            <FittedImage src={images[active]!} alt={`${title}, фотография ${active + 1}`} width={1800} height={1200} neutral={floorPlans.includes(images[active]!)} loading="eager" />
+            <span className="gallery-expand-icon" aria-hidden="true">↗</span>
           </button>
           {canMove && (
             <>
@@ -54,7 +56,7 @@ export default function PortfolioGallery({ title, images, description, details =
           <div className="portfolio-viewer__thumbs" aria-label="Фотографии работы">
             {images.map((image, index) => (
               <button type="button" className={index === active ? 'is-active' : ''} onClick={() => setActive(index)} aria-label={`Показать фотографию ${index + 1}`} aria-pressed={index === active} key={image}>
-                <img src={image} alt="" loading={index < 5 ? 'eager' : 'lazy'} width="180" height="120" />
+                <FittedImage src={image} alt="" width={180} height={120} neutral={floorPlans.includes(image)} loading={index < 5 ? 'eager' : 'lazy'} />
               </button>
             ))}
           </div>

@@ -22,6 +22,7 @@ export interface PortfolioProject {
   seoDescription?: string;
   cover: string;
   images: string[];
+  floorPlans?: string[];
 }
 
 type StoredPortfolioProject = Omit<PortfolioProject, 'id' | 'slug' | 'route' | 'status'> & {

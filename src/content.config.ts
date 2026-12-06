@@ -117,6 +117,7 @@ const portfolio = defineCollection({
     seoDescription: z.string().optional(),
     cover: z.string(),
     images: z.array(z.string()),
+    floorPlans: z.array(z.string()).optional(),
   }),
 });
 

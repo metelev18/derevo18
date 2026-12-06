@@ -2,6 +2,7 @@ import { useRef } from 'react';
 import type { FeedItem } from '../../data/home';
 import ArrowIcon from '../ui/ArrowIcon';
 import SectionTitle from '../ui/SectionTitle';
+import FittedImage from '../ui/FittedImage';
 
 export default function FeedCarousel({ title, items, id }: { title: string; items: FeedItem[]; id: string }) {
   const trackRef = useRef<HTMLDivElement>(null);
@@ -16,7 +17,7 @@ export default function FeedCarousel({ title, items, id }: { title: string; item
         <div ref={trackRef} className="feed__track" tabIndex={0}>
           {items.map((feedItem) => (
             <a className="feed-card" key={`${feedItem.title}-${feedItem.date}`} href={feedItem.href ?? `/coming-soon/?target=${id}`}>
-              <img src={feedItem.image} alt="" loading="lazy" />
+              <FittedImage className="feed-card__image" src={feedItem.image} alt="" />
               <div><h3>{feedItem.title}</h3>{feedItem.excerpt && <p>{feedItem.excerpt}</p>}<time>{feedItem.date}</time></div>
             </a>
           ))}

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { homeContent } from '../../data/home';
 import ArrowIcon from '../ui/ArrowIcon';
 import SectionTitle from '../ui/SectionTitle';
+import FittedImage from '../ui/FittedImage';
 
 export default function Catalog() {
   const [expanded, setExpanded] = useState(false);
@@ -14,7 +15,7 @@ export default function Catalog() {
         {projects.map((project) => (
           <article className="project-card" key={project.title}>
             <a href={project.target} className="project-card__image">
-              <img src={project.image} alt={project.title} loading="lazy" width="560" height="390" />
+              <FittedImage src={project.image} alt={project.title} width={560} height={390} />
             </a>
             <div className="project-card__body">
               <h3>{project.title}</h3>
