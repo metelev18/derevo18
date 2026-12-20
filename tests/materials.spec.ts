@@ -14,10 +14,10 @@ async function openSitePage(page: Page, route: string) {
 test('renders all material cards with local covers and direct links', async ({ page }) => {
   await openSitePage(page, '/material/');
   await expect(page.getByRole('heading', { level: 1, name: 'Материалы для строительства домов и бань' })).toBeVisible();
-  await expect(page.locator('.material-card')).toHaveCount(7);
+  await expect(page.locator('.material-card')).toHaveCount(materialArticles.length);
   await expect(page.locator('.material-card').first().getByRole('link')).toHaveAttribute('href', materialArticles[0]!.route);
   const sources = await page.locator('.material-card img').evaluateAll((images) => images.map((image) => image.getAttribute('src')));
-  expect(sources.every((source) => source?.startsWith('/media/material-article-'))).toBe(true);
+  expect(sources.every((source) => source?.startsWith('/media/'))).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
 });
 

@@ -32,6 +32,7 @@
     "@types/react": "latest",
     "@types/react-dom": "latest",
     "cross-env": "latest",
+    "decap-cms": "3.19.0",
     "eslint": "latest",
     "eslint-plugin-react-hooks": "latest",
     "globals": "latest",
@@ -39,6 +40,7 @@
     "sharp": "latest",
     "typescript": "^6.0.2",
     "typescript-eslint": "latest",
-    "vitest": "latest"
+    "vitest": "latest",
+    "yaml": "2.9.0"
   }
 }

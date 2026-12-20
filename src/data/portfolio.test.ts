@@ -21,7 +21,7 @@ describe('portfolio content', () => {
   it('contains every source work and its complete local gallery', () => {
     expect(portfolioProjects.length).toBeGreaterThan(0);
     expect(portfolioProjects.every((project) => project.images.length > 0)).toBe(true);
-    expect(portfolioProjects.every((project) => project.status === 'published')).toBe(true);
+    expect(portfolioProjects.every((project) => project.status === 'published' || project.status === 'draft')).toBe(true);
   });
 
   it('uses unique source-compatible routes and local images', () => {
@@ -42,6 +42,7 @@ describe('portfolio content', () => {
 
     const generatedProject = {
       ...project,
+      status: 'published' as const,
       seoTitle: 'Индивидуальный SEO-заголовок',
       seoDescription: 'Индивидуальное SEO-описание.',
     };

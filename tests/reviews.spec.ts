@@ -14,7 +14,7 @@ async function openSitePage(page: Page, route: string) {
 test('renders every review card with local covers and direct links', async ({ page }) => {
   await openSitePage(page, '/rewies/');
   await expect(page.getByRole('heading', { level: 1, name: 'ОТЗЫВЫ' })).toBeVisible();
-  await expect(page.locator('.review-card')).toHaveCount(33);
+  await expect(page.locator('.review-card')).toHaveCount(customerReviews.length);
   await expect(page.locator('.review-card').first().getByRole('link')).toHaveAttribute('href', customerReviews[0]!.route);
   const sources = await page.locator('.review-card img').evaluateAll((images) => images.map((image) => image.getAttribute('src')));
   expect(sources.every((source) => source?.startsWith('/media/') && !source.includes('tildacdn.com'))).toBe(true);

@@ -55,6 +55,7 @@ describe('catalog content', () => {
 
     const generatedProject = {
       ...houseProjects[0]!,
+      status: 'published' as const,
       description: 'Уникальное описание проекта.',
       seoTitle: 'Индивидуальный SEO-заголовок',
       seoDescription: 'Индивидуальное SEO-описание.',

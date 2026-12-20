@@ -1,0 +1,87 @@
+---
+import { DECAP_BRANCH, DECAP_REPOSITORY, getDecapOAuthOrigin } from '../../lib/decap-config';
+
+const enabled = Boolean(getDecapOAuthOrigin());
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Редактор сайта ДревМастер</title>
+  </head>
+  <body>
+    {enabled ? (
+      <>
+        <div id="nc-root" data-repository={DECAP_REPOSITORY} data-branch={DECAP_BRANCH}>
+          <p>Загружается редактор сайта…</p>
+        </div>
+        <dialog id="cms-generation" aria-labelledby="cms-generation-title">
+          <form>
+            <h2 id="cms-generation-title"></h2>
+            <p id="cms-generation-description"></p>
+            <label id="cms-generation-topics-label" hidden>
+              Темы — по одной на строку
+              <textarea name="topics" rows="7" placeholder="Тема | проверенные факты"></textarea>
+            </label>
+            <p id="cms-generation-status" role="status" aria-live="polite"></p>
+            <p><a id="cms-generation-run" target="_blank" rel="noopener noreferrer" hidden>Открыть GitHub Actions</a></p>
+            <div class="cms-actions">
+              <button type="button" data-cancel>Закрыть</button>
+              <button type="submit">Запустить</button>
+            </div>
+          </form>
+        </dialog>
+        <script is:inline>window.CMS_MANUAL_INIT = true;</script>
+        <script is:inline src="/admin/assets/decap-cms.js" defer></script>
+        <script>
+          import { startDecap } from '../../cms/decap';
+
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', startDecap, { once: true });
+          } else {
+            startDecap();
+          }
+        </script>
+      </>
+    ) : (
+      <main class="cms-setup">
+        <h1>Редактор сайта ДревМастер</h1>
+        <p>Вход в Decap CMS станет доступен после настройки адреса авторизации.</p>
+        <a href="https://app.pagescms.org/">Открыть Pages CMS</a>
+      </main>
+    )}
+  </body>
+</html>
+
+<style>
+  .cms-setup, dialog {
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #24292f;
+  }
+  .cms-setup {
+    max-width: 38rem;
+    margin: 4rem auto;
+    padding: 1rem;
+  }
+  dialog {
+    width: min(32rem, calc(100% - 3rem));
+    padding: 1.5rem;
+    border: 0;
+    border-radius: 0.75rem;
+    box-shadow: 0 1rem 3rem #0003;
+  }
+  dialog::backdrop { background: #0006; }
+  textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+    font: inherit;
+  }
+  .cms-actions { display: flex; justify-content: flex-end; gap: 0.75rem; }
+  button { padding: 0.5rem 1rem; font: inherit; }
+</style>
