@@ -1,13 +1,10 @@
 {
-  "order": 48,
   "status": "draft",
-  "id": "ce5a980a6c",
-  "slug": "ce5a980a6c-vodosnabzhenie-chastnogo-doma-skvazhina-ili-kolodec-chto-vybrat",
-  "route": "/news/tpost/ce5a980a6c-vodosnabzhenie-chastnogo-doma-skvazhina-ili-kolodec-chto-vybrat/",
+  "order": 48,
   "title": "Водоснабжение частного дома: скважина или колодец — что выбрать",
   "description": "Сравниваем скважину и колодец для деревянного дома или бани: глубина, качество воды, стоимость, обслуживание и риски. Помогаем принять взвешенное решение без лишних затрат.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/30d6a1ba-3f91-48a7-88d5-ba97086038cd.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -124,5 +121,8 @@
       "type": "paragraph",
       "text": "Скважина и колодец — оба варианта имеют право на жизнь, но подходят для разных условий. Колодец дешевле на старте, но требует регулярного ухода и сильнее зависит от сезона. Скважина дороже, зато стабильнее по количеству и качеству воды. Прежде чем принимать решение, проведите геологическое обследование и анализ воды. Если нужна помощь с выбором или расчётом, специалисты «ДревМастер» готовы проконсультировать по вашему участку."
     }
-  ]
+  ],
+  "id": "ce5a980a6c",
+  "slug": "ce5a980a6c-vodosnabzhenie-chastnogo-doma-skvazhina-ili-kolodec-chto-vybrat",
+  "route": "/news/tpost/ce5a980a6c-vodosnabzhenie-chastnogo-doma-skvazhina-ili-kolodec-chto-vybrat/"
 }
