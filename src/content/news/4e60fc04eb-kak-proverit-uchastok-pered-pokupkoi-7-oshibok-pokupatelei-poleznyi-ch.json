@@ -1,13 +1,10 @@
 {
-  "order": 42,
   "status": "draft",
-  "id": "4e60fc04eb",
-  "slug": "4e60fc04eb-kak-proverit-uchastok-pered-pokupkoi-7-oshibok-pokupatelei-poleznyi-ch",
-  "route": "/news/tpost/4e60fc04eb-kak-proverit-uchastok-pered-pokupkoi-7-oshibok-pokupatelei-poleznyi-ch/",
+  "order": 42,
   "title": "Как проверить участок перед покупкой: 7 ошибок покупателей — полезный чек-лист",
   "description": "Перед покупкой земли под деревянный дом или баню важно проверить не только цену и вид. Разбираем семь типичных ошибок покупателей и даем практичный чек-лист, который поможет избежать проблем с документами, грунтом и коммуникациями.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/2164f150-1b43-4fbb-9d94-21a81b1c3cf9.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -165,5 +162,8 @@
       "type": "paragraph",
       "text": "Тщательная проверка участка перед покупкой сэкономит вам время, деньги и нервы в будущем. Не стесняйтесь задавать вопросы продавцу и привлекать специалистов для оценки юридических и технических аспектов. Если вы планируете строительство деревянного дома или бани, специалисты компании «ДревМастер» помогут оценить пригодность участка и подобрать оптимальное проектное решение."
     }
-  ]
+  ],
+  "id": "4e60fc04eb",
+  "slug": "4e60fc04eb-kak-proverit-uchastok-pered-pokupkoi-7-oshibok-pokupatelei-poleznyi-ch",
+  "route": "/news/tpost/4e60fc04eb-kak-proverit-uchastok-pered-pokupkoi-7-oshibok-pokupatelei-poleznyi-ch/"
 }
