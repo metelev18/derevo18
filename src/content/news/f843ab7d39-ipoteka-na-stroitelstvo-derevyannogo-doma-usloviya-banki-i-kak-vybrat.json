@@ -1,13 +1,10 @@
 {
-  "order": 55,
   "status": "draft",
-  "id": "f843ab7d39",
-  "slug": "f843ab7d39-ipoteka-na-stroitelstvo-derevyannogo-doma-usloviya-banki-i-kak-vybrat",
-  "route": "/news/tpost/f843ab7d39-ipoteka-na-stroitelstvo-derevyannogo-doma-usloviya-banki-i-kak-vybrat/",
+  "order": 55,
   "title": "Ипотека на строительство деревянного дома: условия, банки и как выбрать программу",
   "description": "Разбираем, как получить ипотеку на строительство деревянного дома: требования банков, этапы оформления, особенности залога и на что обратить внимание при выборе кредита.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/d3df1831-b9f0-49f6-98b4-524a0c7196a6.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -152,5 +149,8 @@
       "type": "paragraph",
       "text": "Ипотека на строительство деревянного дома — рабочий инструмент, если заранее изучить условия банков, подготовить документы и выбрать надежного подрядчика. Сравните несколько программ, обратите внимание на требования к залогу и поэтапному финансированию, заложите резерв в бюджет. Если останутся вопросы по строительной части, специалисты компании «ДревМастер» помогут разобраться в проекте и смете перед подачей заявки в банк."
     }
-  ]
+  ],
+  "id": "f843ab7d39",
+  "slug": "f843ab7d39-ipoteka-na-stroitelstvo-derevyannogo-doma-usloviya-banki-i-kak-vybrat",
+  "route": "/news/tpost/f843ab7d39-ipoteka-na-stroitelstvo-derevyannogo-doma-usloviya-banki-i-kak-vybrat/"
 }
