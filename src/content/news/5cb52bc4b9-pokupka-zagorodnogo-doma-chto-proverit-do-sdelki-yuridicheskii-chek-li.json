@@ -1,13 +1,10 @@
 {
-  "order": 53,
   "status": "draft",
-  "id": "5cb52bc4b9",
-  "slug": "5cb52bc4b9-pokupka-zagorodnogo-doma-chto-proverit-do-sdelki-yuridicheskii-chek-li",
-  "route": "/news/tpost/5cb52bc4b9-pokupka-zagorodnogo-doma-chto-proverit-do-sdelki-yuridicheskii-chek-li/",
+  "order": 53,
   "title": "Покупка загородного дома: что проверить до сделки — юридический чек-лист",
   "description": "Перед покупкой загородного дома важно проверить документы, права на землю, обременения и техническое состояние. Разбираем пошаговый чек-лист, который поможет избежать юридических рисков и неожиданных затрат.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/f7ebccf0-0c98-43a0-858a-3a6e440ce8df.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -149,5 +146,8 @@
       "type": "paragraph",
       "text": "Покупка загородного дома требует внимательной проверки юридических и технических аспектов. Используйте этот чек-лист как основу, но не пренебрегайте консультацией специалиста. Если вы рассматриваете строительство деревянного дома вместо покупки готового, специалисты компании «ДревМастер» помогут подобрать проект и ответят на вопросы о технологиях и материалах."
     }
-  ]
+  ],
+  "id": "5cb52bc4b9",
+  "slug": "5cb52bc4b9-pokupka-zagorodnogo-doma-chto-proverit-do-sdelki-yuridicheskii-chek-li",
+  "route": "/news/tpost/5cb52bc4b9-pokupka-zagorodnogo-doma-chto-proverit-do-sdelki-yuridicheskii-chek-li/"
 }
