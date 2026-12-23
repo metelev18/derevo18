@@ -1,13 +1,10 @@
 {
-  "order": 37,
   "status": "draft",
-  "id": "8d29f1be0e",
-  "slug": "8d29f1be0e-mezhevanie-uchastka-skolko-stoit-i-zachem-nuzhno-pered-stroitelstvom-d",
-  "route": "/news/tpost/8d29f1be0e-mezhevanie-uchastka-skolko-stoit-i-zachem-nuzhno-pered-stroitelstvom-d/",
+  "order": 37,
   "title": "Межевание участка: сколько стоит и зачем нужно перед строительством деревянного дома",
   "description": "Разбираем, что такое межевание, зачем оно нужно перед строительством деревянного дома или бани, сколько может стоить процедура и как выбрать исполнителя.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/1d059529-6c16-4654-ad29-f5e0b3376e8b.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -124,5 +121,8 @@
       "type": "paragraph",
       "text": "Межевание — это не просто формальность, а необходимая процедура для законного и безопасного строительства деревянного дома или бани. Она помогает защитить ваши права, избежать конфликтов с соседями и обеспечить беспрепятственное подключение коммуникаций. Перед началом работ стоит получить консультацию кадастрового инженера и уточнить стоимость применительно к вашему участку. Специалисты «ДревМастер» могут подсказать, на каком этапе лучше провести межевание и какие документы понадобятся для проектирования."
     }
-  ]
+  ],
+  "id": "8d29f1be0e",
+  "slug": "8d29f1be0e-mezhevanie-uchastka-skolko-stoit-i-zachem-nuzhno-pered-stroitelstvom-d",
+  "route": "/news/tpost/8d29f1be0e-mezhevanie-uchastka-skolko-stoit-i-zachem-nuzhno-pered-stroitelstvom-d/"
 }
