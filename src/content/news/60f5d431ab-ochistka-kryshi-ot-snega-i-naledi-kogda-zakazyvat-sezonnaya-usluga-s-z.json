@@ -1,13 +1,10 @@
 {
-  "order": 49,
   "status": "draft",
-  "id": "60f5d431ab",
-  "slug": "60f5d431ab-ochistka-kryshi-ot-snega-i-naledi-kogda-zakazyvat-sezonnaya-usluga-s-z",
-  "route": "/news/tpost/60f5d431ab-ochistka-kryshi-ot-snega-i-naledi-kogda-zakazyvat-sezonnaya-usluga-s-z/",
+  "order": 49,
   "title": "Очистка крыши от снега и наледи: когда заказывать — сезонная услуга с зимним пиком",
   "description": "Разбираем, почему снег и наледь опасны для деревянного дома, когда нужно вызывать специалистов, какие методы очистки существуют и как выбрать подрядчика. Практические советы для владельцев деревянных домов и бань.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/6efcc724-b579-4620-8323-9865b829d609.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -142,5 +139,8 @@
       "type": "paragraph",
       "text": "Очистка крыши от снега и наледи — необходимая сезонная процедура для владельцев деревянных домов и бань. Своевременное обращение к специалистам помогает избежать серьёзных повреждений кровли и продлить срок службы всего строения. Выбирайте проверенных подрядчиков, заранее планируйте обслуживание и не забывайте о профилактических мерах. Если у вас остались вопросы по уходу за деревянным домом, специалисты компании «ДревМастер» готовы проконсультировать вас."
     }
-  ]
+  ],
+  "id": "60f5d431ab",
+  "slug": "60f5d431ab-ochistka-kryshi-ot-snega-i-naledi-kogda-zakazyvat-sezonnaya-usluga-s-z",
+  "route": "/news/tpost/60f5d431ab-ochistka-kryshi-ot-snega-i-naledi-kogda-zakazyvat-sezonnaya-usluga-s-z/"
 }
