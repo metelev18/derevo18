@@ -1,13 +1,10 @@
 {
-  "order": 52,
   "status": "draft",
-  "id": "8eb2abb0e5",
-  "slug": "8eb2abb0e5-remont-krovli-zimoi-mozhno-li-i-kakie-tehnologii",
-  "route": "/news/tpost/8eb2abb0e5-remont-krovli-zimoi-mozhno-li-i-kakie-tehnologii/",
+  "order": 52,
   "title": "Ремонт кровли зимой: можно ли и какие технологии",
   "description": "Разбираем, когда зимний ремонт кровли оправдан, какие технологии применяются при отрицательных температурах и на что обратить внимание при выборе подрядчика.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/bfb819c3-6856-461c-9095-e752b702272b.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -128,5 +125,8 @@
       "type": "paragraph",
       "text": "Зимний ремонт кровли возможен, но требует особого подхода: правильного выбора материалов, соблюдения технологий и опыта подрядчика. Если ситуация аварийная, не откладывайте обращение к специалистам, но тщательно проверяйте их компетенции. При необходимости вы можете обратиться в компанию «ДревМастер» для консультации и оценки состояния вашей кровли."
     }
-  ]
+  ],
+  "id": "8eb2abb0e5",
+  "slug": "8eb2abb0e5-remont-krovli-zimoi-mozhno-li-i-kakie-tehnologii",
+  "route": "/news/tpost/8eb2abb0e5-remont-krovli-zimoi-mozhno-li-i-kakie-tehnologii/"
 }
