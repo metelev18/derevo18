@@ -1,13 +1,10 @@
 {
-  "order": 43,
   "status": "draft",
-  "id": "7383113242",
-  "slug": "7383113242-septik-dlya-zagorodnogo-doma-kakoi-vybrat-i-skolko-stoit",
-  "route": "/news/tpost/7383113242-septik-dlya-zagorodnogo-doma-kakoi-vybrat-i-skolko-stoit/",
+  "order": 43,
   "title": "Септик для загородного дома: какой выбрать и сколько стоит",
   "description": "Разбираемся в типах септиков, критериях выбора и ориентировочных затратах. Статья поможет понять, какая система подойдет для вашего участка, и какие вопросы задать подрядчику.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/fb844c6d-04b5-40f3-88b3-df52741717de.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -118,5 +115,8 @@
       "type": "paragraph",
       "text": "Выбор септика — ответственное решение, которое влияет на комфорт и безопасность проживания. Оцените свои потребности, изучите условия участка и не стесняйтесь задавать вопросы подрядчику. Если нужна помощь в подборе системы для вашего дома, специалисты компании «ДревМастер» проконсультируют по возможным вариантам."
     }
-  ]
+  ],
+  "id": "7383113242",
+  "slug": "7383113242-septik-dlya-zagorodnogo-doma-kakoi-vybrat-i-skolko-stoit",
+  "route": "/news/tpost/7383113242-septik-dlya-zagorodnogo-doma-kakoi-vybrat-i-skolko-stoit/"
 }
