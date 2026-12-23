@@ -1,13 +1,10 @@
 {
-  "order": 56,
   "status": "draft",
-  "id": "b2e5ec3078",
-  "slug": "b2e5ec3078-skolko-stoit-soderzhat-zagorodnyi-dom-v-god-planiruem-byudzhet-do-pere",
-  "route": "/news/tpost/b2e5ec3078-skolko-stoit-soderzhat-zagorodnyi-dom-v-god-planiruem-byudzhet-do-pere/",
+  "order": 56,
   "title": "Сколько стоит содержать загородный дом в год: планируем бюджет до переезда",
   "description": "Разбираем основные статьи ежегодных расходов на загородный дом: коммунальные платежи, обслуживание инженерных систем, уход за участком, налоги и резерв на ремонт. Статья поможет спланировать бюджет и избежать неожиданных трат.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/cd5e3f5e-69b3-492e-a2b1-c94ff027463b.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -122,5 +119,8 @@
       "type": "paragraph",
       "text": "Содержание загородного дома — это не только коммунальные платежи, но и регулярное обслуживание систем, уход за участком, налоги и отчисления на будущий ремонт. Точная сумма зависит от множества факторов, поэтому перед переездом стоит собрать данные по своему региону и характеристикам дома. Специалисты компании «ДревМастер» могут проконсультировать по особенностям эксплуатации деревянных домов и помочь оценить предстоящие расходы."
     }
-  ]
+  ],
+  "id": "b2e5ec3078",
+  "slug": "b2e5ec3078-skolko-stoit-soderzhat-zagorodnyi-dom-v-god-planiruem-byudzhet-do-pere",
+  "route": "/news/tpost/b2e5ec3078-skolko-stoit-soderzhat-zagorodnyi-dom-v-god-planiruem-byudzhet-do-pere/"
 }
