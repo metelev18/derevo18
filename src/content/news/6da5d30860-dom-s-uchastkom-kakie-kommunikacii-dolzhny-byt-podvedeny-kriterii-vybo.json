@@ -1,13 +1,10 @@
 {
-  "order": 54,
   "status": "draft",
-  "id": "6da5d30860",
-  "slug": "6da5d30860-dom-s-uchastkom-kakie-kommunikacii-dolzhny-byt-podvedeny-kriterii-vybo",
-  "route": "/news/tpost/6da5d30860-dom-s-uchastkom-kakie-kommunikacii-dolzhny-byt-podvedeny-kriterii-vybo/",
+  "order": 54,
   "title": "Дом с участком: какие коммуникации должны быть подведены — критерии выбора",
   "description": "Разбираем, какие инженерные сети нужны для комфортной жизни в деревянном доме, как оценить их состояние при покупке участка и на что обратить внимание при подключении.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/0432ff91-0ae2-441a-85b0-1d1a2601121a.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -172,5 +169,8 @@
       "type": "paragraph",
       "text": "Наличие и состояние коммуникаций — один из ключевых факторов при выборе участка под деревянный дом. Перед покупкой тщательно проверьте электричество, воду, канализацию и отопление, оцените затраты на подключение и не стесняйтесь задавать вопросы продавцу или подрядчику. Это поможет избежать неприятных сюрпризов и сделать дом по-настоящему комфортным для жизни."
     }
-  ]
+  ],
+  "id": "6da5d30860",
+  "slug": "6da5d30860-dom-s-uchastkom-kakie-kommunikacii-dolzhny-byt-podvedeny-kriterii-vybo",
+  "route": "/news/tpost/6da5d30860-dom-s-uchastkom-kakie-kommunikacii-dolzhny-byt-podvedeny-kriterii-vybo/"
 }
