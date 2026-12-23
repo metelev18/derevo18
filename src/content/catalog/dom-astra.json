@@ -1,8 +1,6 @@
 {
-  "order": 24,
   "status": "published",
-  "slug": "dom-astra",
-  "route": "/catalog-house/dom-astra/",
+  "order": 24,
   "category": "house",
   "title": "Проект дома «Астра»",
   "name": "Астра",
@@ -12,12 +10,14 @@
   "rooms": "4 комнаты",
   "bathrooms": "1 санузел",
   "duration": "от 60 дней",
-  "image": "/media/catalog-house-dom-astra.webp",
+  "image": "/media/astra_01_oblozhka_6x5.jpg",
   "gallery": [
-    "/media/catalog-house-dom-astra-gallery-01.webp",
-    "/media/catalog-house-dom-astra-gallery-02.webp"
+    "/media/astra_01_oblozhka_6x5.jpg",
+    "/media/astra_02_kuhnya_6x5.jpg"
   ],
   "floorPlans": [
-    "/media/catalog-house-dom-astra-plan-01.webp"
-  ]
+    "/media/astra_03_planirovka_6x5.jpg"
+  ],
+  "slug": "dom-astra",
+  "route": "/catalog-house/dom-astra/"
 }
