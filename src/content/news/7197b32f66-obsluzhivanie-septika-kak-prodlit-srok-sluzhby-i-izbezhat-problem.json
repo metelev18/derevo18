@@ -1,13 +1,10 @@
 {
-  "order": 51,
   "status": "draft",
-  "id": "7197b32f66",
-  "slug": "7197b32f66-obsluzhivanie-septika-kak-prodlit-srok-sluzhby-i-izbezhat-problem",
-  "route": "/news/tpost/7197b32f66-obsluzhivanie-septika-kak-prodlit-srok-sluzhby-i-izbezhat-problem/",
+  "order": 51,
   "title": "Обслуживание септика: как продлить срок службы и избежать проблем",
   "description": "Септик — важная часть автономной канализации загородного дома. Разбираем, как правильно обслуживать систему, какие работы выполнять регулярно и какие ошибки сокращают срок службы оборудования.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/bfa667b9-e6e1-4a64-8c84-3e380953f29b.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -119,5 +116,8 @@
       "type": "paragraph",
       "text": "Регулярное обслуживание септика — это несложная, но важная процедура, которая продлевает срок службы системы и предотвращает дорогостоящие поломки. Соблюдайте рекомендации производителя, не сбрасывайте в канализацию запрещённые вещества и своевременно обращайтесь к специалистам. Если у вас возникли вопросы по эксплуатации септика или нужна консультация по обслуживанию, специалисты компании «ДревМастер» помогут разобраться."
     }
-  ]
+  ],
+  "id": "7197b32f66",
+  "slug": "7197b32f66-obsluzhivanie-septika-kak-prodlit-srok-sluzhby-i-izbezhat-problem",
+  "route": "/news/tpost/7197b32f66-obsluzhivanie-septika-kak-prodlit-srok-sluzhby-i-izbezhat-problem/"
 }
