@@ -1,13 +1,10 @@
 {
-  "order": 45,
   "status": "draft",
-  "id": "6e11c50b4e",
-  "slug": "6e11c50b4e-otoplenie-derevyannogo-doma-gaz-elektrichestvo-ili-tverdoe-toplivo-sra",
-  "route": "/news/tpost/6e11c50b4e-otoplenie-derevyannogo-doma-gaz-elektrichestvo-ili-tverdoe-toplivo-sra/",
+  "order": 45,
   "title": "Отопление деревянного дома: газ, электричество или твёрдое топливо — сравнение вариантов",
   "description": "Разбираем плюсы и минусы газового, электрического и твердотопливного отопления для деревянного дома. Критерии выбора, стоимость подключения и эксплуатации, советы по безопасности и вопросы подрядчику.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/fcd7735d-453e-4bd3-98e5-c10e1a4313ab.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -140,5 +137,8 @@
       "type": "paragraph",
       "text": "Выбор отопления для деревянного дома — это баланс между первоначальными вложениями, ежемесячными расходами и удобством. Газ удобен, но не всегда доступен; электричество простое, но дорогое; твёрдое топливо автономно, но требует труда. Оцените свои условия, посчитайте затраты на несколько лет вперёд и обязательно проконсультируйтесь со специалистами. Если останутся вопросы, специалисты «ДревМастера» помогут подобрать оптимальное решение для вашего проекта."
     }
-  ]
+  ],
+  "id": "6e11c50b4e",
+  "slug": "6e11c50b4e-otoplenie-derevyannogo-doma-gaz-elektrichestvo-ili-tverdoe-toplivo-sra",
+  "route": "/news/tpost/6e11c50b4e-otoplenie-derevyannogo-doma-gaz-elektrichestvo-ili-tverdoe-toplivo-sra/"
 }
