@@ -1,13 +1,10 @@
 {
-  "order": 50,
   "status": "draft",
-  "id": "d510a7dd06",
-  "slug": "d510a7dd06-uteplenie-derevyannogo-doma-dlya-kruglogodichnogo-prozhivaniya-materia",
-  "route": "/news/tpost/d510a7dd06-uteplenie-derevyannogo-doma-dlya-kruglogodichnogo-prozhivaniya-materia/",
+  "order": 50,
   "title": "Утепление деревянного дома для круглогодичного проживания: материалы и сроки",
   "description": "Разбираем, чем и когда утеплять деревянный дом, чтобы жить в нем круглый год. Сравниваем материалы, объясняем влияние усадки и даем вопросы для подрядчика.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/def84fd6-65fc-4aa8-ad05-6e6c2f9c2fd5.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -137,5 +134,8 @@
       "type": "paragraph",
       "text": "Утепление деревянного дома — важный этап, который напрямую влияет на комфорт и долговечность строения. Выбирайте материалы с учетом типа дома и климатических условий, не торопитесь с работами до завершения усадки и тщательно проверяйте подрядчика. Если у вас остались вопросы по утеплению вашего дома, специалисты компании «ДревМастер» помогут подобрать оптимальное решение."
     }
-  ]
+  ],
+  "id": "d510a7dd06",
+  "slug": "d510a7dd06-uteplenie-derevyannogo-doma-dlya-kruglogodichnogo-prozhivaniya-materia",
+  "route": "/news/tpost/d510a7dd06-uteplenie-derevyannogo-doma-dlya-kruglogodichnogo-prozhivaniya-materia/"
 }
