@@ -1,13 +1,10 @@
 {
-  "order": 40,
   "status": "draft",
-  "id": "c80735b51e",
-  "slug": "c80735b51e-vri-zemelnogo-uchastka-kak-proverit-mozhno-li-stroit-dom",
-  "route": "/news/tpost/c80735b51e-vri-zemelnogo-uchastka-kak-proverit-mozhno-li-stroit-dom/",
+  "order": 40,
   "title": "ВРИ земельного участка: как проверить, можно ли строить дом",
   "description": "Разбираем, что такое вид разрешенного использования, как он влияет на строительство деревянного дома или бани, где и как проверить ВРИ своего участка и что делать, если назначение не подходит.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/5ebdcfd5-bf85-4916-8d58-648ee8914c84.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -129,5 +126,8 @@
       "type": "paragraph",
       "text": "Проверка вида разрешенного использования — обязательный шаг перед покупкой участка или началом строительства. Это занимает немного времени, но уберегает от серьезных юридических и финансовых проблем. Если сомневаетесь в трактовке документов, обратитесь за консультацией к специалистам по земельному праву или кадастровым инженерам."
     }
-  ]
+  ],
+  "id": "c80735b51e",
+  "slug": "c80735b51e-vri-zemelnogo-uchastka-kak-proverit-mozhno-li-stroit-dom",
+  "route": "/news/tpost/c80735b51e-vri-zemelnogo-uchastka-kak-proverit-mozhno-li-stroit-dom/"
 }
