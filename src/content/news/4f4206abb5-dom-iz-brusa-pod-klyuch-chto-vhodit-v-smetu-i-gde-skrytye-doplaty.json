@@ -1,13 +1,10 @@
 {
-  "order": 57,
   "status": "draft",
-  "id": "4f4206abb5",
-  "slug": "4f4206abb5-dom-iz-brusa-pod-klyuch-chto-vhodit-v-smetu-i-gde-skrytye-doplaty",
-  "route": "/news/tpost/4f4206abb5-dom-iz-brusa-pod-klyuch-chto-vhodit-v-smetu-i-gde-skrytye-doplaty/",
+  "order": 57,
   "title": "Дом из бруса под ключ: что входит в смету и где скрытые доплаты",
   "description": "Разбираем, из чего складывается цена дома из бруса под ключ, какие работы и материалы обычно включены в договор, а какие оплачиваются отдельно. Статья поможет избежать неожиданных расходов и правильно сравнить предложения подрядчиков.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/74aef2ac-23d1-40f7-98b1-b8d08005cb3c.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -152,5 +149,8 @@
       "type": "paragraph",
       "text": "Строительство дома из бруса под ключ может быть предсказуемым по бюджету, если заранее разобраться в составе сметы и четко зафиксировать все договоренности. Не стесняйтесь задавать вопросы и требовать подробную расшифровку — это нормальная практика. Если у вас остались сомнения, обратитесь за консультацией к специалистам, которые помогут проверить предложение и избежать скрытых доплат."
     }
-  ]
+  ],
+  "id": "4f4206abb5",
+  "slug": "4f4206abb5-dom-iz-brusa-pod-klyuch-chto-vhodit-v-smetu-i-gde-skrytye-doplaty",
+  "route": "/news/tpost/4f4206abb5-dom-iz-brusa-pod-klyuch-chto-vhodit-v-smetu-i-gde-skrytye-doplaty/"
 }
