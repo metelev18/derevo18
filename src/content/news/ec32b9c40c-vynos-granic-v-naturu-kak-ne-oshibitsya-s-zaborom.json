@@ -1,13 +1,10 @@
 {
-  "order": 38,
   "status": "draft",
-  "id": "ec32b9c40c",
-  "slug": "ec32b9c40c-vynos-granic-v-naturu-kak-ne-oshibitsya-s-zaborom",
-  "route": "/news/tpost/ec32b9c40c-vynos-granic-v-naturu-kak-ne-oshibitsya-s-zaborom/",
+  "order": 38,
   "title": "Вынос границ в натуру: как не ошибиться с забором",
   "description": "Разбираем, зачем нужен вынос границ участка в натуру, как проходит процедура, сколько она может стоить и какие ошибки чаще всего приводят к спорам с соседями. Практические советы для тех, кто планирует строить деревянный дом или баню.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/eed9a29f-bfaf-47b4-aa1f-9fd97317461a.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -140,5 +137,8 @@
       "type": "paragraph",
       "text": "Вынос границ в натуру — небольшая, но важная процедура, которая помогает избежать дорогостоящих ошибок при строительстве и установке забора. Заказывайте услугу у аттестованного кадастрового инженера, сохраняйте акт выноса и сверяйте с ним все строительные работы. Если вы планируете строить деревянный дом или баню, специалисты компании «ДревМастер» помогут правильно расположить постройку с учетом границ и отступов."
     }
-  ]
+  ],
+  "id": "ec32b9c40c",
+  "slug": "ec32b9c40c-vynos-granic-v-naturu-kak-ne-oshibitsya-s-zaborom",
+  "route": "/news/tpost/ec32b9c40c-vynos-granic-v-naturu-kak-ne-oshibitsya-s-zaborom/"
 }
