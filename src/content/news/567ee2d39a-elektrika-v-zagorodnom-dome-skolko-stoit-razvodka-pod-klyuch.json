@@ -1,13 +1,10 @@
 {
-  "order": 46,
   "status": "draft",
-  "id": "567ee2d39a",
-  "slug": "567ee2d39a-elektrika-v-zagorodnom-dome-skolko-stoit-razvodka-pod-klyuch",
-  "route": "/news/tpost/567ee2d39a-elektrika-v-zagorodnom-dome-skolko-stoit-razvodka-pod-klyuch/",
+  "order": 46,
   "title": "Электрика в загородном доме: сколько стоит разводка под ключ",
   "description": "Разбираем, из чего складывается стоимость электромонтажа в деревянном доме, какие факторы влияют на цену и как не переплатить, не потеряв в безопасности.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/4a004fe5-385b-4467-8fc1-cb27b3854106.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -132,5 +129,8 @@
       "type": "paragraph",
       "text": "Стоимость разводки электрики под ключ в загородном доме зависит от множества факторов, и точную цифру можно получить только после детального расчета. Для деревянного дома особенно важно соблюдение норм пожарной безопасности, что может увеличить бюджет. Выбирайте подрядчика с опытом работы с деревом, требуйте подробную смету и не экономьте на безопасности. Если у вас остались вопросы, специалисты компании «ДревМастер» помогут разобраться в деталях и подобрать оптимальное решение для вашего проекта."
     }
-  ]
+  ],
+  "id": "567ee2d39a",
+  "slug": "567ee2d39a-elektrika-v-zagorodnom-dome-skolko-stoit-razvodka-pod-klyuch",
+  "route": "/news/tpost/567ee2d39a-elektrika-v-zagorodnom-dome-skolko-stoit-razvodka-pod-klyuch/"
 }
