@@ -1,13 +1,10 @@
 {
-  "order": 44,
   "status": "draft",
-  "id": "8abd524011",
-  "slug": "8abd524011-burenie-skvazhiny-na-uchastke-ot-chego-zavisyat-cena-i-glubina",
-  "route": "/news/tpost/8abd524011-burenie-skvazhiny-na-uchastke-ot-chego-zavisyat-cena-i-glubina/",
+  "order": 44,
   "title": "Бурение скважины на участке: от чего зависят цена и глубина",
   "description": "Разбираемся, какие факторы влияют на стоимость и глубину скважины для загородного дома, какие бывают типы скважин и как не переплатить за воду.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/412f7db9-8185-4b4b-a93d-6874bb08e77b.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -145,5 +142,8 @@
       "type": "paragraph",
       "text": "Бурение скважины — ответственный этап, от которого зависит комфорт проживания в загородном доме. Чтобы не ошибиться, стоит заранее разобраться в типах скважин, факторах цены и критериях выбора подрядчика. Если у вас остались вопросы по водоснабжению вашего участка, специалисты компании «ДревМастер» помогут сориентироваться в деталях и подскажут, на что обратить внимание."
     }
-  ]
+  ],
+  "id": "8abd524011",
+  "slug": "8abd524011-burenie-skvazhiny-na-uchastke-ot-chego-zavisyat-cena-i-glubina",
+  "route": "/news/tpost/8abd524011-burenie-skvazhiny-na-uchastke-ot-chego-zavisyat-cena-i-glubina/"
 }
