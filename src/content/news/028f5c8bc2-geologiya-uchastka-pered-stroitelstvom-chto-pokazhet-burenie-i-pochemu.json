@@ -1,13 +1,10 @@
 {
-  "order": 39,
   "status": "draft",
-  "id": "028f5c8bc2",
-  "slug": "028f5c8bc2-geologiya-uchastka-pered-stroitelstvom-chto-pokazhet-burenie-i-pochemu",
-  "route": "/news/tpost/028f5c8bc2-geologiya-uchastka-pered-stroitelstvom-chto-pokazhet-burenie-i-pochemu/",
+  "order": 39,
   "title": "Геология участка перед строительством: что покажет бурение и почему это обязательный этап",
   "description": "Разбираем, зачем нужно геологическое исследование грунта перед строительством деревянного дома или бани, какие данные получает заказчик и как они влияют на выбор фундамента, проект и бюджет.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/394c1c3f-7c56-44f9-81ed-6d63def0d708.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -121,5 +118,8 @@
       "type": "paragraph",
       "text": "Геологическое исследование — это не формальность, а способ защитить будущий дом от дорогостоящих деформаций. Полученные данные позволяют выбрать фундамент, соответствующий реальным условиям участка, и избежать переплат за избыточные решения. Перед началом строительства стоит обсудить с подрядчиком порядок проведения геологии и убедиться, что проект будет опираться на фактические характеристики грунта."
     }
-  ]
+  ],
+  "id": "028f5c8bc2",
+  "slug": "028f5c8bc2-geologiya-uchastka-pered-stroitelstvom-chto-pokazhet-burenie-i-pochemu",
+  "route": "/news/tpost/028f5c8bc2-geologiya-uchastka-pered-stroitelstvom-chto-pokazhet-burenie-i-pochemu/"
 }
