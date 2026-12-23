@@ -1,13 +1,10 @@
 {
-  "order": 47,
   "status": "draft",
-  "id": "25ddea6fd6",
-  "slug": "25ddea6fd6-gazifikaciya-derevyannogo-doma-sroki-stoimost-i-dokumenty",
-  "route": "/news/tpost/25ddea6fd6-gazifikaciya-derevyannogo-doma-sroki-stoimost-i-dokumenty/",
+  "order": 47,
   "title": "Газификация деревянного дома: сроки, стоимость и документы",
   "description": "Разбираем этапы подключения газа к частному дому: какие документы собрать, сколько это стоит и как долго ждать. Практические советы для владельцев деревянных домов и бань.",
   "date": "23.12.2026",
-  "cover": "/media/news-draft-placeholder.svg",
+  "cover": "/media/fcd7735d-453e-4bd3-98e5-c10e1a4313ab.jpg",
   "blocks": [
     {
       "type": "paragraph",
@@ -130,5 +127,8 @@
       "type": "paragraph",
       "text": "Газификация деревянного дома — многоэтапный процесс, требующий времени, финансовых вложений и внимания к деталям. Чтобы избежать задержек и лишних расходов, стоит заранее проконсультироваться со специалистами, уточнить требования местной газовой службы и тщательно выбрать подрядчика. Если у вас остались вопросы по подготовке дома к газификации, обратитесь к нашим инженерам — мы поможем разобраться в нюансах и предложим оптимальное решение."
     }
-  ]
+  ],
+  "id": "25ddea6fd6",
+  "slug": "25ddea6fd6-gazifikaciya-derevyannogo-doma-sroki-stoimost-i-dokumenty",
+  "route": "/news/tpost/25ddea6fd6-gazifikaciya-derevyannogo-doma-sroki-stoimost-i-dokumenty/"
 }
