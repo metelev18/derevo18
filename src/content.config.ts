@@ -21,6 +21,7 @@ const catalog = defineCollection({
     slug: z.string().optional(),
     route: z.string().optional(),
     category: z.enum(['house', 'sauna']),
+    technology: z.enum(['timber', 'frame', '']).nullish().transform((value) => value || 'timber'),
     title: z.string(),
     name: z.string(),
     area: z.string(),
@@ -288,11 +289,14 @@ const history = defineCollection({
   }),
 });
 
+const packageSectionsSchema = z.array(z.object({ title: z.string(), items: z.array(z.string()) }));
+
 const catalogSettings = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/catalog-settings' }),
   schema: z.object({
-    seo: z.object({ house: seoSchema, sauna: seoSchema }),
-    packageSections: z.array(z.object({ title: z.string(), items: z.array(z.string()) })),
+    seo: z.object({ house: seoSchema, sauna: seoSchema, frameHouse: seoSchema, frameSauna: seoSchema }),
+    packageSections: packageSectionsSchema,
+    framePackageSections: packageSectionsSchema.optional(),
     interiorSections: z.array(z.object({
       title: z.string(),
       description: z.string(),

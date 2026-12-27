@@ -11,6 +11,18 @@
       "description": "Каталог проектов деревянных бань и банных комплексов с характеристиками и вариантами комплектации.",
       "canonicalPath": "/catalog-sauna/",
       "ogImage": "/media/catalog-sauna-banya-s-hozblokom.webp"
+    },
+    "frameHouse": {
+      "title": "Каркасные дома | Компания «ДревМастер»",
+      "description": "Каталог проектов каркасных домов с фотографиями, характеристиками и планировками.",
+      "canonicalPath": "/catalog-frame-house/",
+      "ogImage": "/media/logo.webp"
+    },
+    "frameSauna": {
+      "title": "Каркасные бани | Компания «ДревМастер»",
+      "description": "Каталог проектов каркасных бань с фотографиями, характеристиками и планировками.",
+      "canonicalPath": "/catalog-frame-sauna/",
+      "ogImage": "/media/logo.webp"
     }
   },
   "packageSections": [
@@ -67,6 +79,7 @@
       ]
     }
   ],
+  "framePackageSections": [],
   "interiorSections": [
     {
       "title": "Кухня",

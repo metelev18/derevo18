@@ -59,6 +59,23 @@ components:
         label: Запретить индексацию
         type: boolean
         default: false
+  catalog_package_sections:
+    type: object
+    label: Базовая комплектация
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{title}"
+    fields:
+      - name: title
+        label: Раздел
+        type: string
+        required: true
+      - name: items
+        label: Пункты
+        type: string
+        required: true
+        list: true
 
 content:
   - name: pages
@@ -550,6 +567,17 @@ content:
                   label: Дома
                 - name: sauna
                   label: Бани
+          - name: technology
+            label: Технология строительства
+            type: select
+            default: timber
+            description: Выберите «Каркасная», чтобы карточка появилась во вкладке каркасных домов или бань.
+            options:
+              values:
+                - name: timber
+                  label: Брус или бревно
+                - name: frame
+                  label: Каркасная
           - name: title
             label: Заголовок карточки
             type: string
@@ -649,24 +677,19 @@ content:
               - name: sauna
                 component: seo
                 label: Каталог бань
+              - name: frameHouse
+                component: seo
+                label: Каркасные дома
+              - name: frameSauna
+                component: seo
+                label: Каркасные бани
           - name: packageSections
-            label: Базовая комплектация
-            type: object
+            component: catalog_package_sections
             required: true
-            list:
-              collapsible:
-                collapsed: true
-                summary: "{title}"
-            fields:
-              - name: title
-                label: Раздел
-                type: string
-                required: true
-              - name: items
-                label: Пункты
-                type: string
-                required: true
-                list: true
+          - name: framePackageSections
+            component: catalog_package_sections
+            label: Комплектация каркасных проектов
+            description: Показывается на карточках каркасных домов и бань после заполнения.
           - name: interiorSections
             label: Интерьер домов
             type: object

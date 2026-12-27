@@ -38,8 +38,9 @@ describe('project copy generation', () => {
   });
 
   it('builds an allowlisted fact set and requires portfolio evidence', () => {
-    expect(buildSourceFacts('catalog', {
+    const facts = buildSourceFacts('catalog', {
       category: 'house',
+      technology: 'frame',
       title: 'Проект дома',
       name: 'Компакт',
       area: '80 кв. м',
@@ -47,7 +48,9 @@ describe('project copy generation', () => {
       floors: '1 этаж',
       duration: 'от 60 дней',
       description: 'Старый текст',
-    })).not.toHaveProperty('description');
+    });
+    expect(facts.technology).toBe('frame');
+    expect(facts).not.toHaveProperty('description');
 
     expect(() => buildSourceFacts('portfolio', {
       title: 'Готовый дом',

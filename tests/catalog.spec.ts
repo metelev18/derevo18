@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { allProjects, houseProjects, saunaProjects } from '../src/data/catalog';
+import { allProjects, getCatalogSectionProjects, saunaProjects } from '../src/data/catalog';
 
 async function openReady(page: Page, route: string) {
   await page.goto(route);
@@ -12,13 +12,16 @@ async function openReady(page: Page, route: string) {
 }
 
 test('renders all house projects with local images and working links', async ({ page }) => {
+  const projects = getCatalogSectionProjects('house');
   await openReady(page, '/catalog-house/');
   await expect(page.getByRole('heading', { level: 1, name: 'Дома' })).toBeVisible();
-  await expect(page.locator('.catalog-card')).toHaveCount(houseProjects.length);
+  await expect(page.locator('.catalog-card')).toHaveCount(projects.length);
   await expect(page.getByRole('link', { name: 'Дома', exact: true })).toHaveAttribute('aria-current', 'page');
-  await expect(page.locator('.catalog-card').first().getByRole('link', { name: 'Проект дома «Подшивалово»' }).first()).toHaveAttribute('href', '/catalog-house/dom-podshivalovo/');
+  if (projects.length > 0) {
+    await expect(page.locator('.catalog-card').first().getByRole('link', { name: projects[0]!.title }).first()).toHaveAttribute('href', projects[0]!.route);
+  }
   const sources = await page.locator('.catalog-card .fitted-image__foreground').evaluateAll((images) => images.map((image) => image.getAttribute('src')));
-  expect(sources).toHaveLength(houseProjects.length);
+  expect(sources).toHaveLength(projects.length);
   expect(sources.every((source) => source?.startsWith('/media/') && !source.includes('tildacdn.com'))).toBe(true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
 });
@@ -26,10 +29,25 @@ test('renders all house projects with local images and working links', async ({ 
 test('renders all sauna projects and switches between catalogs', async ({ page }) => {
   await openReady(page, '/catalog-sauna/');
   await expect(page.getByRole('heading', { level: 1, name: 'Проекты бань' })).toBeVisible();
-  await expect(page.locator('.catalog-card')).toHaveCount(saunaProjects.length);
+  await expect(page.locator('.catalog-card')).toHaveCount(getCatalogSectionProjects('sauna').length);
   await expect(page.getByRole('link', { name: 'Бани', exact: true })).toHaveAttribute('aria-current', 'page');
-  await expect(page.locator('.catalog-tabs').getByRole('link', { name: 'Дома' })).toHaveAttribute('href', '/catalog-house/');
+  const tabs = page.getByRole('navigation', { name: 'Тип проектов' });
+  await expect(tabs.getByRole('link', { name: 'Дома', exact: true })).toHaveAttribute('href', '/catalog-house/');
   expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
+
+  for (const [section, label, path] of [
+    ['frameHouse', 'Каркасные дома', '/catalog-frame-house/'],
+    ['frameSauna', 'Каркасные бани', '/catalog-frame-sauna/'],
+  ] as const) {
+    await tabs.getByRole('link', { name: label }).click();
+    await expect(page).toHaveURL(path);
+    await expect(page.getByRole('heading', { level: 1, name: label })).toBeVisible();
+    await expect(tabs.getByRole('link', { name: label })).toHaveAttribute('aria-current', 'page');
+    const projects = getCatalogSectionProjects(section);
+    await expect(page.locator('.catalog-card')).toHaveCount(projects.length);
+    if (projects.length === 0) await expect(page.getByText('Проекты пока не добавлены.')).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
+  }
 });
 
 test('renders a complete project card with preview SEO', async ({ page }) => {

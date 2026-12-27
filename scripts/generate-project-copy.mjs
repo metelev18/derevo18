@@ -128,6 +128,7 @@ export function buildSourceFacts(kind, entry) {
   if (kind === 'catalog') {
     return {
       category: requiredText(entry.category, 'category', 20),
+      technology: optionalText(entry.technology, 'technology', 20),
       title: requiredText(entry.title, 'title'),
       name: requiredText(entry.name, 'name'),
       area: requiredText(entry.area, 'area'),

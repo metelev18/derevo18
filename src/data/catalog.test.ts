@@ -1,12 +1,17 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
+import catalogSettings from '../content/catalog-settings/index.json' with { type: 'json' };
 import {
   allProjects,
   basePackageSections,
+  catalogSections,
   catalogSeo,
   getCatalogProjectsForEnvironment,
+  getCatalogSectionProjects,
+  getProjectCatalogSection,
   getProjectDescription,
+  getProjectPackageSections,
   getProjectSeo,
   getRelatedProjects,
   houseProjects,
@@ -48,10 +53,14 @@ describe('catalog content', () => {
     expect(JSON.stringify(allProjects)).not.toContain('tildacdn.com');
   });
 
-  it('defines indexable local catalog metadata and related projects', () => {
-    expect(catalogSeo.house.canonicalPath).toBe('/catalog-house/');
-    expect(catalogSeo.sauna.canonicalPath).toBe('/catalog-sauna/');
-    expect(getRelatedProjects(houseProjects[0]!, 3)).toHaveLength(3);
+  it('defines local metadata for all four catalog sections and keeps related projects in the same section', () => {
+    for (const [key, seo] of Object.entries(catalogSeo)) {
+      expect(seo.canonicalPath).toBe(catalogSections[key as keyof typeof catalogSections].href);
+    }
+    const firstHouse = houseProjects[0]!;
+    const itsSection = getProjectCatalogSection(firstHouse);
+    const related = getCatalogSectionProjects(itsSection).filter((project) => project.route !== firstHouse.route).slice(0, 3);
+    expect(getRelatedProjects(firstHouse, 3)).toEqual(related);
 
     const generatedProject = {
       ...houseProjects[0]!,
@@ -71,6 +80,23 @@ describe('catalog content', () => {
     expect(getCatalogProjectsForEnvironment([generatedProject, draftProject], 'preview'))
       .toHaveLength(2);
     expect(getProjectSeo(draftProject).noindex).toBe(true);
+  });
+
+  it('places frame projects in separate lists and selects only the frame package', () => {
+    const house = { ...houseProjects[0]!, technology: 'timber' as const };
+    const sauna = { ...saunaProjects[0]!, technology: 'timber' as const };
+    const frameHouse = { ...house, technology: 'frame' as const, description: undefined };
+    const frameSauna = { ...sauna, technology: 'frame' as const };
+    const projects = [house, sauna, frameHouse, frameSauna];
+
+    expect(getCatalogSectionProjects('house', projects)).toEqual([house]);
+    expect(getCatalogSectionProjects('sauna', projects)).toEqual([sauna]);
+    expect(getCatalogSectionProjects('frameHouse', projects)).toEqual([frameHouse]);
+    expect(getCatalogSectionProjects('frameSauna', projects)).toEqual([frameSauna]);
+    expect(getProjectPackageSections(house)).toEqual(basePackageSections);
+    expect(getProjectPackageSections(frameHouse)).toEqual(catalogSettings.framePackageSections ?? []);
+    expect(getProjectPackageSections(frameSauna)).toEqual(catalogSettings.framePackageSections ?? []);
+    expect(getProjectDescription(frameHouse)).toContain('каркасной технологии');
   });
 
   it('defines the complete package and house interior sections', () => {
