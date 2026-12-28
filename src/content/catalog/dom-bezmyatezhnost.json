@@ -1,8 +1,6 @@
 {
-  "order": 23,
   "status": "published",
-  "slug": "dom-bezmyatezhnost",
-  "route": "/catalog-house/dom-bezmyatezhnost/",
+  "order": 23,
   "category": "house",
   "title": "Проект дома «Безмятежность»",
   "name": "Безмятежность",
@@ -12,13 +10,15 @@
   "rooms": "2 комнаты",
   "bathrooms": "1 санузел",
   "duration": "от 60 дней",
-  "image": "/media/catalog-house-dom-bezmyatezhnost.webp",
+  "image": "/media/aa0eae18-3776-4089-b7d8-06a0e2abdbd7.jpg",
   "gallery": [
-    "/media/catalog-house-dom-bezmyatezhnost-gallery-01.webp",
-    "/media/catalog-house-dom-bezmyatezhnost-gallery-02.webp",
-    "/media/catalog-house-dom-bezmyatezhnost-gallery-03.webp"
+    "/media/884b22aa-9cfd-484c-b654-1e4f01a8d95f.jpg",
+    "/media/6edc3a4a-36aa-48ad-9870-3ac0b857ae02.jpg",
+    "/media/5f8b5466-9491-400b-b8a6-e1d2f798b503.jpg"
   ],
   "floorPlans": [
-    "/media/catalog-house-dom-bezmyatezhnost-plan-01.webp"
-  ]
+    "/media/e0a269a7-51ea-4c37-91ad-7a96c0bb7e5c.jpg"
+  ],
+  "slug": "dom-bezmyatezhnost",
+  "route": "/catalog-house/dom-bezmyatezhnost/"
 }
