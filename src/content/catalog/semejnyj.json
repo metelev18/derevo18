@@ -1,8 +1,6 @@
 {
-  "order": 7,
   "status": "published",
-  "slug": "semejnyj",
-  "route": "/catalog-house/semejnyj/",
+  "order": 7,
   "category": "house",
   "title": "Проект дома «Семейный»",
   "name": "Семейный",
@@ -12,13 +10,15 @@
   "rooms": "3 комнаты",
   "bathrooms": "1 санузел",
   "duration": "от 60 дней",
-  "image": "/media/catalog-house-semejnyj.webp",
+  "image": "/media/f7945103-e36a-4c1d-8191-e2bc0a7d329a.jpg",
   "gallery": [
-    "/media/catalog-house-semejnyj-gallery-01.webp",
-    "/media/catalog-house-semejnyj-gallery-02.webp",
-    "/media/catalog-house-semejnyj-gallery-03.webp"
+    "/media/f7945103-e36a-4c1d-8191-e2bc0a7d329a.jpg",
+    "/media/0789f547-91c2-4a25-a5a8-902a12e8a570.jpg",
+    "/media/2a87dac4-2dbf-4f45-a934-2a984ad958fc.jpg"
   ],
   "floorPlans": [
-    "/media/catalog-house-semejnyj-plan-01.webp"
-  ]
+    "/media/bccca436-c51d-4ed4-9603-b3cad1424a60.jpg"
+  ],
+  "slug": "semejnyj",
+  "route": "/catalog-house/semejnyj/"
 }
