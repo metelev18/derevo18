@@ -1,8 +1,6 @@
 {
-  "order": 21,
   "status": "published",
-  "slug": "dom-grafit",
-  "route": "/catalog-house/dom-grafit/",
+  "order": 21,
   "category": "house",
   "title": "Проект дома «Графит»",
   "name": "Графит",
@@ -12,15 +10,15 @@
   "rooms": "3 комнаты",
   "bathrooms": "1 санузел",
   "duration": "от 60 дней",
-  "image": "/media/catalog-house-dom-grafit.webp",
+  "image": "/media/7af74f14-90b9-4ff4-9491-479ba7bec028.jpg",
   "gallery": [
-    "/media/catalog-house-dom-grafit-gallery-01.webp",
-    "/media/catalog-house-dom-grafit-gallery-02.webp",
-    "/media/catalog-house-dom-grafit-gallery-03.webp",
-    "/media/catalog-house-dom-grafit-gallery-04.webp",
-    "/media/catalog-house-dom-grafit-gallery-05.webp"
+    "/media/7af74f14-90b9-4ff4-9491-479ba7bec028.jpg",
+    "/media/6f27b6ac-02f1-4ed0-8cbe-aac54e37e90a.jpg",
+    "/media/90231181-3649-4ee9-a67c-a125a8abcd54.jpg"
   ],
   "floorPlans": [
-    "/media/catalog-house-dom-grafit-plan-01.webp"
-  ]
+    "/media/5d6c25a2-81d8-4416-86db-78204496164c.jpg"
+  ],
+  "slug": "dom-grafit",
+  "route": "/catalog-house/dom-grafit/"
 }
