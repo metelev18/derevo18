@@ -1,8 +1,6 @@
 {
-  "order": 14,
   "status": "published",
-  "slug": "dom-kompakt",
-  "route": "/catalog-house/dom-kompakt/",
+  "order": 14,
   "category": "house",
   "title": "Проект дома «Компакт»",
   "name": "Компакт",
@@ -12,14 +10,15 @@
   "rooms": "2 комнаты",
   "bathrooms": "1 санузел",
   "duration": "от 50 дней",
-  "image": "/media/catalog-house-dom-kompakt.webp",
+  "image": "/media/1d3a5be9-af89-45f8-ba3e-42f2b77428a9.jpg",
   "gallery": [
-    "/media/catalog-house-dom-kompakt-gallery-01.webp",
-    "/media/catalog-house-dom-kompakt-gallery-02.webp",
-    "/media/catalog-house-dom-kompakt-gallery-03.webp",
-    "/media/catalog-house-dom-kompakt-gallery-04.webp"
+    "/media/3581fb94-a594-4632-9f58-7870921b0e08.jpg",
+    "/media/519fea60-a063-4ed0-8f09-16216cbaba69.jpg",
+    "/media/c78df3be-8da7-4383-af0b-828eeb3f8e41.jpg"
   ],
   "floorPlans": [
-    "/media/catalog-house-dom-kompakt-plan-01.webp"
-  ]
+    "/media/142f07b8-e3a1-4b6b-85fc-41bd9272fa26.jpg"
+  ],
+  "slug": "dom-kompakt",
+  "route": "/catalog-house/dom-kompakt/"
 }
