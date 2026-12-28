@@ -1,8 +1,6 @@
 {
-  "order": 10,
   "status": "published",
-  "slug": "pomeste",
-  "route": "/catalog-house/pomeste/",
+  "order": 10,
   "category": "house",
   "title": "Проект дома «Поместье»",
   "name": "Поместье",
@@ -12,14 +10,15 @@
   "rooms": "6 комнат",
   "bathrooms": "2 санузла",
   "duration": "от 90 дней",
-  "image": "/media/catalog-house-pomeste.webp",
+  "image": "/media/6f2fd6d4-5f58-4b55-a2e8-622d6e85d115.jpg",
   "gallery": [
-    "/media/catalog-house-pomeste-gallery-01.webp",
-    "/media/catalog-house-pomeste-gallery-02.webp",
-    "/media/catalog-house-pomeste-gallery-03.webp",
-    "/media/catalog-house-pomeste-gallery-04.webp"
+    "/media/6f2fd6d4-5f58-4b55-a2e8-622d6e85d115.jpg",
+    "/media/d285640c-1d4a-4acf-a900-135f3e56a1e4.jpg",
+    "/media/07a8cc80-3245-4d33-aa3b-7b6551b37cda.jpg"
   ],
   "floorPlans": [
-    "/media/catalog-house-pomeste-plan-01.webp"
-  ]
+    "/media/6caddadd-10c5-4d6f-89d8-1f1da6a2660e.jpg"
+  ],
+  "slug": "pomeste",
+  "route": "/catalog-house/pomeste/"
 }
